@@ -195,26 +195,7 @@ serial.onError = function(error) {
 | :--- | :--- | :--- |
 | `error` | `string` | Description of the serial port error. |
 
-## Building
 
-### Windows
-
-```bash
-gcc main.c -o serial.exe -ladvapi32 -static-libgcc -static
-gcc bsl_serial.c -o serial.dll -shared -ladvapi32 -static-libgcc -static
-```
-
-For the library as a shared object:
-
-```bash
-gcc -shared -fPIC -o bsl_serial.so bsl_serial.c
-```
-
-### Raspberry Pi / Linux ARM
-
-```bash
-aarch64-linux-gnu-gcc -shared -fPIC -o bslserial.so bsl_serial.c
-```
 
 ## License and Author
 
